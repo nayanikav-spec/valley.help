@@ -9,7 +9,7 @@ ValleyHelp is a mobile-friendly web app designed to make community resources eas
 ## Features
 
 ### 1. Contacts
-- Quick access to emergency services (911).
+- Quick access to emergency services such as (911).
 - Important hotlines, including 988, Poison Control and the National Domestic Violence Hotline.
 - Heat and air-quality alerts based on live weather and air-quality data from the Open-Meteo API.
 - Direct calling links for supported phone numbers.
@@ -89,7 +89,7 @@ Contributions and suggestions are welcome. You can open an issue or submit a pul
 
 ValleyHelp is an informational community resource. It is not a replacement for official emergency notifications, professional medical advice or direct confirmation from listed facilities.
 
-For immediate emergencies, call 911.
+Call 911 for immediate emergencies.
 
 ---
 
